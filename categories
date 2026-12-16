@@ -14,7 +14,7 @@
   },
   "bad piggies": {
     "folder": "Arcade & Action",
-    "description": "Build wacky contraptions to carry pigs across each level."
+    "description": "Build wacky contraptions to carry pigs across each level.",
     "badge": "HOT"
   },
   "Physics sandbox": {
@@ -27,7 +27,7 @@
   },
   "final earth 2": {
     "folder": "Sandboxes & Sims",
-    "description": "Sci-fi vertical city builder set in space."
+    "description": "Sci-fi vertical city builder set in space.",
     "badge": "BUGGY"
   },
   "Chess": {
@@ -52,7 +52,7 @@
   },
   "Gartic phone": {
     "folder": "Multiplayer",
-    "description": "Drawing and guessing telephone party game with friends."
+    "description": "Drawing and guessing telephone party game with friends.",
     "badge": "PARTY"
   },
   "sprout AI": {
