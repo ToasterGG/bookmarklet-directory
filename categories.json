@@ -1,0 +1,63 @@
+{
+  "_guide": "Add any bookmark name as a key with a 'folder' (or 'folders' array) and a short 'description'. Any new folder name automatically creates a new folder/group in the directory!",
+  "Tanuki sunset": {
+    "folder": "Arcade & Action",
+    "description": "Downhill longboarding arcade game with retro neon vibes."
+  },
+  "plane shooter game": {
+    "folder": "Arcade & Action",
+    "description": "Fast-paced sky shooter — dodge enemy fire and rack up points."
+  },
+  "tempo fast game": {
+    "folder": "Arcade & Action",
+    "description": "Quick reflex rhythm and speed challenge."
+  },
+  "bad piggies": {
+    "folder": "Arcade & Action",
+    "description": "Build wacky contraptions to carry pigs across each level."
+  },
+  "Physics sandbox": {
+    "folder": "Sandboxes & Sims",
+    "description": "Experiment freely with gravity, particles, and physics objects."
+  },
+  "World sim game": {
+    "folder": "Sandboxes & Sims",
+    "description": "SimBox world simulator — shape worlds and watch them evolve."
+  },
+  "final earth 2": {
+    "folder": "Sandboxes & Sims",
+    "description": "Sci-fi vertical city builder set in space."
+  },
+  "Chess": {
+    "folder": "Strategy & Idle",
+    "description": "Classic chess right inside your browser."
+  },
+  "cookieclicker": {
+    "folder": "Strategy & Idle",
+    "description": "Bake cookies, unlock upgrades, and grow a massive cookie empire."
+  },
+  "Games": {
+    "folder": "Game Hubs",
+    "description": "Collection of multiple unblocked mini-games in one launcher."
+  },
+  "Seraph-unblocked": {
+    "folder": "Game Hubs",
+    "description": "Seraph unblocked browser game portal and archive."
+  },
+  "Krillion": {
+    "folder": "Game Hubs",
+    "description": "Unblocked browser game hub and launcher."
+  },
+  "Gartic phone": {
+    "folder": "Multiplayer",
+    "description": "Drawing and guessing telephone party game with friends."
+  },
+  "sprout AI": {
+    "folder": "Tools & AI",
+    "description": "Community AI assistant right inside your browser."
+  },
+  "bookmarklet directory": {
+    "folder": "Tools & AI",
+    "description": "Opens this Bookmarklet Directory straight from your bookmarks bar."
+  }
+}
