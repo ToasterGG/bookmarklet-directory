@@ -62,5 +62,8 @@
   "bookmarklet directory": {
     "folder": "Tools & AI",
     "description": "Opens this Bookmarklet Directory straight from your bookmarks bar."
-  }
+  },
+  "Youtube player": {
+    "folder": "Tools & AI",
+    "description": "Lets you watch youtube without going to youtube."
 }
